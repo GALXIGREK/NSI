@@ -1,2 +1,2 @@
 # NSI
-Cous NSI
+Cours NSI
